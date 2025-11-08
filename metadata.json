@@ -1,0 +1,7 @@
+
+{
+  "description": "An interactive web application displaying the financial model for Randomtrip. It includes a glossary of key metrics, a detailed Cap Table, an interactive pre-seed investment simulator to calculate potential returns based on a SAFE note, and a dynamic 'What-If' analysis section. The What-If tool allows users to toggle between Base, Optimistic, and Deceleration scenarios to see corresponding 3-year projections for P&L and Cash Flow.",
+  "prompt": "",
+  "requestFramePermissions": [],
+  "name": "App"
+}
